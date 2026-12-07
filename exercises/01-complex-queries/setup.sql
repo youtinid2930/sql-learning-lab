@@ -1,7 +1,8 @@
 
 /* =====================================================
-   SQL COMPLEX PRACTICE #01
-   Database: SQL Server
+   Module 01 — Complexe Queries
+   Database: SQLEcommerceManagement02
+   SQL Server / T-SQL
    ===================================================== */
 
 -- 1. Create database
